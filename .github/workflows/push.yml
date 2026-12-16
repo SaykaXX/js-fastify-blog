@@ -33,4 +33,4 @@ jobs:
             saykaxx/js-fastify-blog:${{ github.sha }}
 
       - name: Output image digest
-        run: echo "Image digest: ${{ steps.docker_build.outputs.digest }}" >> $GITHUB_STEP_SUMMARY
+        run: echo "Image digest ${{ steps.docker_build.outputs.digest }}" >> $GITHUB_STEP_SUMMARY
